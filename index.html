@@ -610,11 +610,11 @@
       savedAt:new Date().toISOString()
     };
     try{
-      fetch("https://docs.google.com/forms/d/e/1FAIpQLSeC-FD_MqSdhlRFz1yZaCt4Tf7xwPjbOvHqeul32qrL5tYbow/formResponse",{
+      fetch("https://script.google.com/macros/s/AKfycbxbiZqyPnJ6Ag-6XaK9_ZofrmWy859lClzQqPh55-U-mneWquUHBm06oG26GPBpoKgvwQ/exec",{
         method:"POST",
         mode:"no-cors",
-        headers:{"Content-Type":"application/x-www-form-urlencoded"},
-        body:"entry.2008173856="+encodeURIComponent(JSON.stringify(payload)),
+        headers:{"Content-Type":"text/plain;charset=utf-8"},
+        body:JSON.stringify(payload),
         keepalive:true
       }).catch(function(){});
     }catch(e){ /* 저장 실패해도 결과는 보여줘요 */ }
